@@ -1,0 +1,96 @@
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.home {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.home img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+
+.langs {
+  display: flex;
+  gap: 8px;
+  margin: 28px 0 8px;
+}
+
+.langs a {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.block {
+  padding-top: 28px;
+  scroll-margin-top: 8px;
+}
+
+.block + .block {
+  margin-top: 40px;
+  border-top: 1px solid var(--border);
+}
+
+.page h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 8px;
+}
+
+.page h2 {
+  font-size: 20px;
+  line-height: 1.3;
+  margin: 28px 0 8px;
+}
+
+.updated {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+
+.page p {
+  margin: 0 0 12px;
+}
+
+.page ul,
+.page ol {
+  margin: 0 0 12px;
+  padding-left: 22px;
+}
+
+.page li {
+  margin-bottom: 6px;
+}
+
+.page a {
+  color: var(--link);
+}
+
+.footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+}

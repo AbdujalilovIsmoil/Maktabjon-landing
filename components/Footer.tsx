@@ -41,7 +41,7 @@ export default function Footer() {
           </nav>
           <nav className="foot-col" aria-label="Ilova">
             <h4>Ilova</h4>
-            <a href="#nazorat">Ota-ona uchun</a><a href="#talim">O‘quvchi uchun</a><a href="#ilova">Ilova ichida</a><a href="#sinab">Sinab ko‘ring</a><a href="#faq">Savollar</a>
+            <a href="#nazorat">Ota-ona uchun</a><a href="#talim">O‘quvchi uchun</a><a href="#ilova">Ilova ichida</a><a href="#sinab">Sinab ko‘ring</a><a href="/privacy">Maxfiylik siyosati</a><a href="/delete-account">Hisobni o‘chirish</a><a href="#faq">Savollar</a>
           </nav>
         </div>
         <div className="foot-word" aria-hidden>{WORD.map((l, i) => <b key={i} style={{ '--d': `${i * 55}ms` } as React.CSSProperties}><span>{l}</span></b>)}</div>
