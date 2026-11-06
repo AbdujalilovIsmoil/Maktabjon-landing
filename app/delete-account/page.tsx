@@ -55,7 +55,7 @@ export default function DeleteAccountPage() {
         <ul>
           <li>Server jurnallari (IP manzil, vaqt): 30 kungacha.</li>
           <li>Xavfsizlik jurnalidagi hisob faoliyati yozuvlari: qonuniy zarurat bo‘lsa.</li>
-          <li>Shifrlangan zaxira nusxalari: ular almashguncha, faqat tizimni favqulodda tiklash uchun.</li>
+          <li>Shifrlangan zaxira nusxalari: ular almashguncha, eng ko‘pi bilan 24 oy, faqat tizimni favqulodda tiklash uchun.</li>
         </ul>
         <p>Batafsil: <a href="/privacy#uz">Maxfiylik siyosati</a>.</p>
       </section>
@@ -90,7 +90,7 @@ export default function DeleteAccountPage() {
         <ul>
           <li>Журналы сервера (IP-адрес, время): до 30 дней.</li>
           <li>Записи о действиях в журнале безопасности: если этого требует закон.</li>
-          <li>Зашифрованные резервные копии: до их замены, только для аварийного восстановления.</li>
+          <li>Зашифрованные резервные копии: до их замены, не дольше 24 месяцев, только для аварийного восстановления.</li>
         </ul>
         <p>Подробнее: <a href="/privacy#ru">Политика конфиденциальности</a>.</p>
       </section>
@@ -125,7 +125,7 @@ export default function DeleteAccountPage() {
         <ul>
           <li>Server logs (IP address, time): up to 30 days.</li>
           <li>Account activity records in the security log: where the law requires.</li>
-          <li>Encrypted backups: until they are replaced, only for disaster recovery.</li>
+          <li>Encrypted backups: until they are replaced, at most 24 months, only for disaster recovery.</li>
         </ul>
         <p>More details: <a href="/privacy#en">Privacy Policy</a>.</p>
       </section>

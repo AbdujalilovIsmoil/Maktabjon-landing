@@ -91,9 +91,9 @@ export default function PrivacyPage() {
 
         <h2>7. Saqlash muddati</h2>
         <p>
-          Ma’lumotlar hisob faol bo‘lgan davrda saqlanadi. Joylashuv tarixi farzand profili yoki hisob o‘chirilguncha saqlanadi. Server
-          jurnallari 30 kun saqlanadi. O‘chirilgan ma’lumotlar shifrlangan zaxira nusxalarida ular almashguncha qolishi mumkin; bu nusxalar
-          faqat tizimni favqulodda tiklash uchun ishlatiladi. Xavfsizlik jurnalida hisob faoliyati yozuvlari qonuniy zarurat bo‘yicha qolishi
+          Ma’lumotlar hisob faol bo‘lgan davrda saqlanadi. Joylashuv tarixi 30 kun saqlanadi, undan eskisi avtomatik o‘chiriladi; har qurilmaning
+          faqat oxirgi nuqtasi profil yoki hisob o‘chirilguncha qoladi. Server jurnallari 30 kun saqlanadi. O‘chirilgan ma’lumotlar shifrlangan
+          zaxira nusxalarida ular almashguncha, eng ko‘pi bilan 24 oy qolishi mumkin; bu nusxalar faqat tizimni favqulodda tiklash uchun ishlatiladi. Xavfsizlik jurnalida hisob faoliyati yozuvlari qonuniy zarurat bo‘yicha qolishi
           mumkin.
         </p>
 
@@ -174,9 +174,10 @@ export default function PrivacyPage() {
 
         <h2>7. Срок хранения</h2>
         <p>
-          Данные хранятся, пока аккаунт активен. История местоположений хранится до удаления профиля ребёнка или аккаунта. Журналы сервера
-          хранятся 30 дней. Удалённые данные могут оставаться в зашифрованных резервных копиях до их замены; эти копии используются только для
-          аварийного восстановления. Записи о действиях в журнале безопасности могут сохраняться, если этого требует закон.
+          Данные хранятся, пока аккаунт активен. История местоположений хранится 30 дней, более старые данные удаляются автоматически; только
+          последняя точка каждого устройства остаётся до удаления профиля или аккаунта. Журналы сервера хранятся 30 дней. Удалённые данные могут
+          оставаться в зашифрованных резервных копиях до их замены, но не дольше 24 месяцев; эти копии используются только для аварийного
+          восстановления. Записи о действиях в журнале безопасности могут сохраняться, если этого требует закон.
         </p>
 
         <h2>8. Удаление аккаунта и данных</h2>
@@ -256,9 +257,9 @@ export default function PrivacyPage() {
 
         <h2>7. Retention</h2>
         <p>
-          Data is kept while the account is active. Location history is kept until the child’s profile or the account is deleted. Server logs are
-          kept for 30 days. Deleted data may remain in encrypted backups until they are replaced; those backups are used only for disaster
-          recovery. Account activity records in the security log may be kept where the law requires.
+          Data is kept while the account is active. Location history is kept for 30 days and older points are deleted automatically; only the last
+          point of each device stays until the profile or account is deleted. Server logs are kept for 30 days. Deleted data may remain in encrypted
+          backups until they are replaced, for at most 24 months; those backups are used only for disaster recovery. Account activity records in the security log may be kept where the law requires.
         </p>
 
         <h2>8. Deleting your account and data</h2>
