@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Maktabjon ilovasi qanday ma’lumotlarni yig‘adi, nima uchun ishlatadi va qanday o‘chirish mumkin. Privacy Policy.',
 };
 
-const EMAIL = 'ismoilbek20050421@gmail.com';
+const EMAIL = COMPANY.email;
 const mail = <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
 const del = <a href="/delete-account">www.maktabjon.app/delete-account</a>;
 

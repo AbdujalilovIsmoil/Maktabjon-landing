@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Maktabjon hisobingizni va ma’lumotlaringizni o‘chirish. Delete your Maktabjon account and data.',
 };
 
-const EMAIL = 'ismoilbek20050421@gmail.com';
+const EMAIL = COMPANY.email;
 const mailUz = `mailto:${EMAIL}?subject=${encodeURIComponent('Maktabjon hisobini o‘chirish')}&body=${encodeURIComponent('Telefon raqamim: +998\nRol: ota-ona / o‘quvchi')}`;
 const mailRu = `mailto:${EMAIL}?subject=${encodeURIComponent('Удаление аккаунта Maktabjon')}&body=${encodeURIComponent('Мой номер телефона: +998\nРоль: родитель / ученик')}`;
 const mailEn = `mailto:${EMAIL}?subject=${encodeURIComponent('Delete my Maktabjon account')}&body=${encodeURIComponent('My phone number: +998\nRole: parent / student')}`;
