@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import styles from '../legal.module.css';
+import { COMPANY } from '../../lib/company';
 
 export const metadata: Metadata = {
   title: 'Hisobni o‘chirish — Maktabjon',
@@ -130,7 +131,11 @@ export default function DeleteAccountPage() {
         <p>More details: <a href="/privacy#en">Privacy Policy</a>.</p>
       </section>
 
-      <p className={styles.footer}>© 2026 Maktabjon · <a href="https://www.maktabjon.app">www.maktabjon.app</a></p>
+      <p className={styles.footer}>
+        © 2026 {COMPANY.legalName} ({COMPANY.legalNameEn}) · {COMPANY.addressEn} · {COMPANY.phone} · {COMPANY.email}
+        <br />
+        <a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a> · <a href="/about">About &amp; Contact</a>
+      </p>
     </main>
   );
 }

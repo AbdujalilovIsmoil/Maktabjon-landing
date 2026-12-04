@@ -2,6 +2,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { COMPANY, mailHref, telHref } from '../lib/company';
 
 const WORD = 'MAKTABJON'.split('');
 
@@ -41,12 +42,23 @@ export default function Footer() {
           </nav>
           <nav className="foot-col" aria-label="Ilova">
             <h4>Ilova</h4>
-            <a href="#nazorat">Ota-ona uchun</a><a href="#talim">O‘quvchi uchun</a><a href="#ilova">Ilova ichida</a><a href="#sinab">Sinab ko‘ring</a><a href="/privacy">Maxfiylik siyosati</a><a href="/delete-account">Hisobni o‘chirish</a><a href="#faq">Savollar</a>
+            <a href="#nazorat">Ota-ona uchun</a><a href="#talim">O‘quvchi uchun</a><a href="#ilova">Ilova ichida</a><a href="#sinab">Sinab ko‘ring</a><a href="#faq">Savollar</a>
           </nav>
+          <nav className="foot-col" aria-label="Hujjatlar">
+            <h4>Hujjatlar</h4>
+            <a href="/terms">Foydalanish shartlari</a><a href="/privacy">Maxfiylik siyosati</a><a href="/delete-account">Hisobni o‘chirish</a><a href="/about" lang="en">About us (English)</a>
+          </nav>
+          <address className="foot-col foot-contact" aria-label="Aloqa">
+            <h4>Aloqa</h4>
+            <b>{COMPANY.legalName}</b>
+            <span>{COMPANY.addressUz}</span>
+            <a href={telHref}>{COMPANY.phone}</a>
+            <a href={mailHref}>{COMPANY.email}</a>
+          </address>
         </div>
         <div className="foot-word" aria-hidden>{WORD.map((l, i) => <b key={i} style={{ '--d': `${i * 55}ms` } as React.CSSProperties}><span>{l}</span></b>)}</div>
         <div className="foot-bottom">
-          <span>© 2026 Maktabjon. Barcha huquqlar himoyalangan.</span>
+          <span>© 2026 {COMPANY.legalName} ({COMPANY.legalNameEn}). STIR: {COMPANY.tin}. Barcha huquqlar himoyalangan.</span>
           <span>Nazorat • Ta’lim • Kasb • Kelajak</span>
         </div>
       </div>

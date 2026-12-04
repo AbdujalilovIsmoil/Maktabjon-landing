@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import styles from '../legal.module.css';
+import { COMPANY } from '../../lib/company';
 
 export const metadata: Metadata = {
   title: 'Maxfiylik siyosati — Maktabjon',
@@ -105,6 +106,9 @@ export default function PrivacyPage() {
 
         <h2>9. O‘zgarishlar va aloqa</h2>
         <p>Siyosat o‘zgarsa, shu sahifa va yuqoridagi sana yangilanadi. Savollar uchun: {mail}.</p>
+        <p>
+          Ma’lumotlar operatori: <b>{COMPANY.legalName}</b>, {COMPANY.addressUz}, tel. {COMPANY.phone}.
+        </p>
       </section>
 
       <section id="ru" className={styles.block} lang="ru">
@@ -188,6 +192,9 @@ export default function PrivacyPage() {
 
         <h2>9. Изменения и контакты</h2>
         <p>При изменении политики обновятся эта страница и дата выше. Вопросы: {mail}.</p>
+        <p>
+          Оператор данных: <b>{COMPANY.legalName}</b>, {COMPANY.addressUz}, тел. {COMPANY.phone}.
+        </p>
       </section>
 
       <section id="en" className={styles.block} lang="en">
@@ -270,9 +277,16 @@ export default function PrivacyPage() {
 
         <h2>9. Changes and contact</h2>
         <p>If this policy changes, this page and the date above will be updated. Questions: {mail}.</p>
+        <p>
+          Data controller: <b>{COMPANY.legalName}</b> ({COMPANY.legalNameEn}), {COMPANY.addressEn}, phone {COMPANY.phone}.
+        </p>
       </section>
 
-      <p className={styles.footer}>© 2026 Maktabjon · <a href="https://www.maktabjon.app">www.maktabjon.app</a></p>
+      <p className={styles.footer}>
+        © 2026 {COMPANY.legalName} ({COMPANY.legalNameEn}) · {COMPANY.addressEn} · {COMPANY.phone} · {COMPANY.email}
+        <br />
+        <a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a> · <a href="/about">About &amp; Contact</a>
+      </p>
     </main>
   );
 }

@@ -213,6 +213,7 @@ export default function Landing() {
             {NAV.map(([id, label]) => <a key={id} href={`#${id}`} className={active === id ? 'active' : ''}>{label}</a>)}
           </div>
           <div className="nav-r">
+            <a href="/about" className="nav-lang" lang="en" title="About us &amp; Contact (English)">EN</a>
             <ThemeToggle />
             <a href="#yuklash" className="btn btn-primary magnet">Yuklab olish</a>
           </div>
