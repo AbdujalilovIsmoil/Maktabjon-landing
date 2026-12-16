@@ -76,8 +76,10 @@ export default function PrivacyPage() {
         <p>
           Maktabjon faqat ota-onalar o‘z farzandlarini kuzatishi uchun mo‘ljallangan. Uni boshqa odamni, masalan turmush o‘rtog‘i yoki
           xodimni kuzatish uchun ishlatish taqiqlanadi. Bola qurilmasida ilova belgisi va doimiy bildirishnoma ko‘rinib turadi, har bir
-          ruxsatdan oldin nima yig‘ilishi tushuntiriladi va rozilik so‘raladi. Ruxsatlarni telefon sozlamalaridan istalgan vaqt o‘chirish
-          mumkin. Himoya o‘chirilsa, ota-onaga xabar boradi.
+          ruxsatdan oldin nima yig‘ilishi tushuntiriladi va rozilik so‘raladi. Joylashuv va ilovalardan foydalanish ruxsatlarini telefon
+          sozlamalaridan istalgan vaqt o‘chirish mumkin, bunda ota-onaga xabar boradi. Ilovalarni cheklash (Accessibility) xizmati yoqilgan
+          paytda Maktabjon uni o‘chirish va ilovani olib tashlash sahifalarini yopadi va ota-onaga xabar beradi. Ota-ona qurilmani uzsa, bu
+          himoya to‘xtaydi.
         </p>
 
         <h2>4. Bolalar ma’lumotlari</h2>
@@ -178,8 +180,10 @@ export default function PrivacyPage() {
         <p>
           Maktabjon предназначен только для того, чтобы родители следили за своими детьми. Использовать его для слежки за другими людьми,
           например супругом или сотрудником, запрещено. На устройстве ребёнка видны значок приложения и постоянное уведомление, перед каждым
-          разрешением объясняется, что будет собираться, и запрашивается согласие. Разрешения можно отключить в настройках телефона в любое
-          время. Если защита отключена, родитель получает уведомление.
+          разрешением объясняется, что будет собираться, и запрашивается согласие. Доступ к местоположению и к данным об использовании
+          приложений можно отключить в настройках телефона в любое время, родитель получит уведомление. Пока включена служба ограничения
+          приложений (Accessibility), Maktabjon закрывает страницы, где её можно отключить или удалить приложение, и уведомляет родителя.
+          Если родитель отвяжет устройство, эта защита перестаёт работать.
         </p>
 
         <h2>4. Данные детей</h2>
@@ -280,8 +284,9 @@ export default function PrivacyPage() {
         <p>
           Maktabjon is designed only for parents to monitor their own children. Using it to track anyone else, such as a spouse or an employee,
           is prohibited. On the child’s device the app icon and a persistent notification stay visible, and before each permission the app
-          explains what will be collected and asks for consent. Permissions can be turned off in phone settings at any time. If protection is
-          turned off, the parent is notified.
+          explains what will be collected and asks for consent. Location and app usage access can be turned off in phone settings at any time;
+          the parent is notified. While the app limits (Accessibility) service is on, Maktabjon closes the settings pages where the service
+          can be turned off or the app removed, and notifies the parent. If the parent unlinks the device, this protection stops.
         </p>
 
         <h2>4. Children’s data</h2>
