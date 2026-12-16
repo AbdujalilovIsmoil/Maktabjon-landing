@@ -48,6 +48,7 @@ export default function DeleteAccountPage() {
           <li>Hisob: telefon raqami, ism, profil rasmi, bildirishnoma tokenlari va sessiyalar.</li>
           <li>O‘quv ma’lumotlari: dars va test natijalari, XP, yutuqlar, sertifikatlar, AI suhbatlari, o‘yin natijalari va do‘stlar ro‘yxati.</li>
           <li>Joylashuv tarixi, ilovalar ro‘yxati, ekran vaqti, limitlar va xavfsiz hududlar.</li>
+          <li>Premium obunalari va to‘lovlar tarixi, yordam chati (xabar, rasm, video va ovozli xabarlar).</li>
           <li><b>Ota-ona</b> hisobi o‘chsa: barcha farzand profillari va ularning yuqoridagi ma’lumotlari.</li>
           <li><b>O‘quvchi</b> hisobi o‘chsa: uning farzand profili va ma’lumotlari. Ota-onaga xabar boradi.</li>
         </ul>
@@ -83,6 +84,7 @@ export default function DeleteAccountPage() {
           <li>Аккаунт: номер телефона, имя, фото профиля, токены уведомлений и сессии.</li>
           <li>Учебные данные: результаты уроков и тестов, XP, достижения, сертификаты, чаты с ИИ, результаты игр и список друзей.</li>
           <li>История местоположений, список приложений, экранное время, лимиты и безопасные зоны.</li>
+          <li>История подписок Premium и платежей, чат поддержки (сообщения, фото, видео и голосовые).</li>
           <li>При удалении аккаунта <b>родителя</b>: все профили детей и их перечисленные данные.</li>
           <li>При удалении аккаунта <b>ученика</b>: его профиль ребёнка и данные. Родитель получит уведомление.</li>
         </ul>
@@ -118,6 +120,7 @@ export default function DeleteAccountPage() {
           <li>Account: phone number, name, profile photo, notification tokens and sessions.</li>
           <li>Learning data: lesson and test results, XP, achievements, certificates, AI chats, game results and friends list.</li>
           <li>Location history, app list, screen time, limits and safe zones.</li>
+          <li>Premium subscription and payment history, support chat (messages, photos, videos and voice messages).</li>
           <li>If a <b>parent</b> account is deleted: all child profiles and their data listed above.</li>
           <li>If a <b>student</b> account is deleted: that child profile and its data. The parent is notified.</li>
         </ul>
